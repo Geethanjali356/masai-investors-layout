@@ -1,0 +1,77 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+  color: #333;
+}
+
+.header {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #fff;
+  border-bottom: 2px solid #ddd;
+}
+
+.header h1 {
+  margin: 0 0 10px;
+  font-size: 2rem;
+  color: #222;
+}
+
+.header p {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.investors-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px 20px;
+}
+
+.investor {
+  background-color: #fff;
+  width: 250px;
+  padding: 20px;
+  margin: 10px;
+  border: 3px solid #eee;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.investor:hover {
+  transform: translateY(-5px);
+}
+
+.investor img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.investor h3 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+  color: #111;
+}
+
+.investor p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #666;
+}
